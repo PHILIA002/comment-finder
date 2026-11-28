@@ -1,8 +1,8 @@
-import SearchForm from "../components/SearchForm";
+import SearchForm from "../components/search/SearchForm";
 
 export default function Home() {
   return (
-    <main className="min-h-screen px-4 py-16">
+    <main className="px-4 py-16">
       <div className="max-w-2xl mx-auto">
         <SearchForm />
       </div>
